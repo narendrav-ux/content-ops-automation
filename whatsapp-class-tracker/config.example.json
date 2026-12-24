@@ -1,0 +1,9 @@
+{
+  "webAppUrl": "YOUR_APPS_SCRIPT_WEB_APP_URL",
+  "token": "SAME_VALUE_AS_THE_SCRIPT_PROPERTY",
+  "groups": ["My Class Group"],
+  "allowedSenders": ["Teacher Name"],
+  "assignmentKeywords": ["assignment", "homework"],
+  "catchUpMessages": 500,
+  "chromePath": ""
+}

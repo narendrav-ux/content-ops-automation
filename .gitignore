@@ -4,3 +4,9 @@ __pycache__/
 .env
 *.mp4
 *.mov
+node_modules/
+config.json
+state.json
+.wwebjs_auth/
+.wwebjs_cache/
+result.csv
